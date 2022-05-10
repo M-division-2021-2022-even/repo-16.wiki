@@ -1,1 +1,0 @@
-NEED STATEMENT: A canteen is planning to dispose 
