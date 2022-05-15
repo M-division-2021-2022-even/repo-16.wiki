@@ -1,15 +1,23 @@
-Paper cup crushing machine is used to crush the paper cups so it's easy to dispose them.
-After looking into some concepts of desigining the machine, Some information has been gathered on how this machine can be designed.
+# Paper cup crushing machine:
+
+ It  is basically a semi-automatic machine which is portable, hygienic and user friendly used to crush the paper cups so it's easy to dispose them.
+
+After looking into some concepts of designing the machine, Some information has been gathered on how this machine can be designed.
+
 ![paper cup crushing machine](https://user-images.githubusercontent.com/105193299/168459048-c0b74bb3-a26b-4a88-9670-f08393b13ae1.jpeg)
+
 This is a motor based machine, which includes a sensor that intimates when the crushing is completed either through a beep or a voice.
 And is also able to select and reject the crushed cups before crushing them [ i.e. notifications will be provided by the machine].
 
-**It includes following components that are responsible for the working of the machine:**
+
+## **It includes following components that are responsible for the working of the machine:**
+
 1. DC Motor[2 motors one for operating crusher and the other for conveyer]
 2. Arduino uno
 3. IR sensor
 4. Crusher
 5. Alarm
 
-**The information about the machine is gathered through this video attached below:**
+### **The information about the machine is gathered through this video attached below:**
+
 https://youtu.be/iSHGmWzAKHw
