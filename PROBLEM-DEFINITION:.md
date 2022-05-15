@@ -106,11 +106,11 @@ soln: It should be around 12v.
 
 5. ### What should be the current rate of the machine?
 
-soln: It should be around 10,0000mah.
+soln: It should be around 10,0000mAh.
 
 6. ### How much percentage of the cup should be crushed?
 
-soln: About 75% of its original dimension.
+soln: About 75% of it's original dimension.
 
 7. ### What should be the deadline for the above project?
 
@@ -122,6 +122,13 @@ soln: Around 3 months.
 
 The constraints are as follows:
 
+* The length of the paper cup should be around 8cm.
+* The size of the machine should be of dimensions around 5 cubic ft.
+* The weight of the machine should be less than 5kg.
+* The voltage rate of the machine should be around 12v.
+* The current rate of the machine should be around 10,000mAh.
+* Percentage of the cup to be crushed is about 75% of it's original dimension.
+* The deadline for the above project is around 3 months.
 
 
 
