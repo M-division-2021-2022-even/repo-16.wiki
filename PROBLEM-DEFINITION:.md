@@ -42,4 +42,44 @@ The objectives are as follows:
 * It should be portable enough.
 * Yes, It should be detachable.
 
+# **# FUNCTIONS:**
+
+1. Is the flikkering light indication required to indicate if the machine has stopped working?
+
+soln: Yes, indication is required.
+
+2. Should the machine operate without sound?
+
+soln: Yes, It should operate without any sounds.
+
+3. What should be the type of crushing?
+
+soln: The crushing should be done horizontally.
+
+4. Should the cups crushed be collected?
+
+soln: Yes, they should be collected.
+
+5. Is the alarm required to indicate if the machine is overloaded?
+
+soln: Yes, It is required.
+
+6. Is IR sensor required to indicate that the crushing has been completed?
+
+soln: Yes, It is required.
+
+7. Does it require a sensor to indicate whether the cups to be crushed have finished?
+
+soln: Yes, It requires a sensor.
+
+# **# PROBLEM DEFINITION 1.2**
+
+1.2 Identify Functions:
+
+The functions are as follows:
+
+* 
+
+
+
 
