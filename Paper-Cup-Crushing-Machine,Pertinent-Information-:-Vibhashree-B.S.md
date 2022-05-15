@@ -7,7 +7,7 @@ After looking into some concepts of designing the machine, Some information has 
 ![paper cup crushing machine](https://user-images.githubusercontent.com/105193299/168459048-c0b74bb3-a26b-4a88-9670-f08393b13ae1.jpeg)
 
 This is a motor based machine, which includes a sensor that intimates when the crushing is completed either through a beep or a voice.
-And is also able to select and reject the crushed cups before crushing them [ i.e. notifications will be provided by the machine].
+And is also able to select and reject the crushed cups before crushing them [ i.e. notifications will be provided by the machine].It is an electrical driven machine. which is able to crush the cups up to 75% of original dimension of the cups.
 
 
 ## **It includes following components that are responsible for the working of the machine:**
@@ -18,7 +18,7 @@ And is also able to select and reject the crushed cups before crushing them [ i.
 ### 4. Crusher
 ### 5. Alarm
 
-It is an electrical driven machine. which is able to crush the cups up to 75% of original dimension of the cups.
+### Circuit of the machine:
 
 ![circuit of the machine](https://user-images.githubusercontent.com/105193299/168460122-d524c321-1546-4141-8259-f13e28edaaad.jpeg)
 
