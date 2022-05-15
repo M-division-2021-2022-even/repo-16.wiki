@@ -74,11 +74,58 @@ soln: Yes, It requires a sensor.
 
 # **# PROBLEM DEFINITION 1.2**
 
-1.2 Identify Functions:
+ ## 1.2 Identify Functions:
 
 The functions are as follows:
 
-* 
+* A flikkering light to indicate whether the machine has stopped working.
+* The machine should operate without any sounds.
+* The paper cup crushing should be done horizontally.
+* A collector to collect the number of cups crushed.
+* Alarm to indicate if the machine is overloaded.
+* IR sensor to indicate that the crushing has been completed.
+* Sensor to indicate whether the cups to be crushed have finished.
+
+# **# CONSTRAINTS:**
+
+1. ### What should be the length of the paper cup?
+
+soln: It should be of 8cm.
+
+2. ### What should be the size of the machine?
+
+soln: It should be of dimensions around 5 cubic ft.
+
+3. ###  What should be the weight of the machine?
+
+soln: It should be less than 5kgs.
+
+4. ### What should be the voltage rate of the machine?
+
+soln: It should be around 12v.
+
+5. ### What should be the current rate of the machine?
+
+soln: It should be around 10,0000mah.
+
+6. ### How much percentage of the cup should be crushed?
+
+soln: About 75% of its original dimension.
+
+7. ### What should be the deadline for the above project?
+
+soln: Around 3 months.
+
+# **# PROBLEM DEFINITION 1.3:**
+
+## 1.3 Identify Constraints:
+
+The constraints are as follows:
+
+
+
+
+
 
 
 
