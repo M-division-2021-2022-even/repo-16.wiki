@@ -1,4 +1,4 @@
-**# OBJECTIVES:**
+# **# OBJECTIVES:**
 
 1. ### What should be the size of the paper cup?
 
@@ -8,7 +8,7 @@ soln: It should be of small size.
 
 soln: It should have low strength.
 
-3.###  What is the budget?
+3. ###  What is the budget?
 
 soln: It should be affordable enough.
 
@@ -16,7 +16,7 @@ soln: It should be affordable enough.
 
 soln: Li-ion battery should be used.
 
-5.###  What should be the durability of the machine?
+5. ###  What should be the durability of the machine?
 
 soln: It should have moderate durability.
 
@@ -28,9 +28,9 @@ soln: It should be portable enough.
 
 soln: Yes, It should be detachable.
 
-**# PROBLEM DEFINITION 1.1:**
+# **# PROBLEM DEFINITION 1.1:**
 
-## Identify Objectives:
+## 1.1 Identify Objectives:
 
 The objectives are as follows:
 
@@ -41,3 +41,5 @@ The objectives are as follows:
 * It should have moderate durability.
 * It should be portable enough.
 * Yes, It should be detachable.
+
+
