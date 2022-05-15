@@ -28,7 +28,6 @@ soln: It should be portable enough.
 
 soln: Yes, It should be detachable.
 
-# **# PROBLEM DEFINITION 1.1:**
 
 ## 1.1 Identify Objectives:
 
@@ -72,7 +71,7 @@ soln: Yes, It is required.
 
 soln: Yes, It requires a sensor.
 
-# **# PROBLEM DEFINITION 1.2**
+
 
  ## 1.2 Identify Functions:
 
@@ -116,7 +115,7 @@ soln: About 75% of it's original dimension.
 
 soln: Around 3 months.
 
-# **# PROBLEM DEFINITION 1.3:**
+
 
 ## 1.3 Identify Constraints:
 
