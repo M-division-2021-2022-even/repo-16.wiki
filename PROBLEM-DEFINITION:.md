@@ -5,7 +5,6 @@ The battery to be used in the machine is Li-ion battery. The machine should have
 
 # **# PROBLEM DEFINITION 1.2 [FUNCTIONS]:**
 
-*# **# PROBLEM DEFINITION 1.2 [FUNCTIONS]:**
 
 * Design a Automatic Paper Cup Crushing Machine which should have a flikkering light to indicate if the machine has stopped working, and also the machine should operate without any sounds. The  crushing of the paper cup should be done horizontally. There should be a collector in order to collect the crushed cups, an alarm to indicate if the machine is overloaded. It should have an IR sensor to indicate whether the crushing has been completed or not, as well as another sensor to indicate whether the cups to be crushed are finished or not.
 
