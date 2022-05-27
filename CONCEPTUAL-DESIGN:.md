@@ -1,3 +1,14 @@
+# **FUNCTIONS:**
+
+
+
+
+
+
+
+
+
+
 # Morphological Chart
 |Sl no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |-----|------------|-------|-------|-------|-------|
