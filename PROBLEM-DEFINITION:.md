@@ -1,7 +1,7 @@
 # **# PROBLEM DEFINITION 1.1 [OBJECTIVES]:**
 
 * Design a Automatic Paper Cup Crushing Machine which should be of small size. The budget to design the machine should be affordable enough.
-The battery to be used in the machine is Li-ion battery. The machine should have moderate durability, should be portable enough and detachable.
+The battery to be used in the machine is Li-ion battery. The machine should have good durability, should be portable enough and detachable.
 
 # **# PROBLEM DEFINITION 1.2 [FUNCTIONS]:**
 
