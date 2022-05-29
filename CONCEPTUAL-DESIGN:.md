@@ -15,6 +15,10 @@
 ![function tree](https://user-images.githubusercontent.com/105193299/170812422-9ea43488-905e-4999-8aeb-abc230e1047e.png)
 
 
+# **Morphological chart:**
+
+
+![Screenshot (5)](https://user-images.githubusercontent.com/105193299/170884651-475b1b43-7e63-4253-be13-1e2bfa32ed30.png)
 
 
 
