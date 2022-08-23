@@ -14,7 +14,7 @@
 
  ### **Disposing Unit:**
 
-### **Statement **: In our sprint 2 we have designed a disposing box, that stores the crushed cups, and a motor is fixed to it.
+### **Statement** : In our sprint 2 we have designed a disposing box, that stores the crushed cups, and a motor is fixed to it.
 
 ![image](https://user-images.githubusercontent.com/105193299/186244620-0b3876fc-9f5e-4841-93cb-087de6129f7d.png)
 
