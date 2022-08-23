@@ -24,7 +24,7 @@
 
 ### **User Input:**
 
-### **Statement **: 
+### **Statement** : 
 In our sprint 3 we have made a user input which consists of 12 segments to handle the cups. Other than this we have made a opening and closing door so that the cups are transferred to the disposing unit.
 
 ![image](https://user-images.githubusercontent.com/105193299/186247320-ce03b407-f727-475d-b782-8eebfcf81a16.png)
